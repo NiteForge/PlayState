@@ -1,0 +1,147 @@
+﻿<?xml version="1.0"?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="LOCPlayState_SettingsHelpLabel">Hilfe</sys:String>
+    <sys:String x:Key="LOCPlayState_MenuItemAddToBlacklistDescription">Ausgewählte Spiele zur PlayState Blacklist hinzufügen</sys:String>
+    <sys:String x:Key="LOCPlayState_MenuItemRemoveFromBlacklistDescription">Entferne ausgewählte Spiele von der Playstate Blacklist</sys:String>
+    <sys:String x:Key="LOCPlayState_MenuItemAddToPlaytimeSuspendDescription">Konfiguriere ausgewählte Spiele, um nur die Spielzeit zu unterbrechen</sys:String>
+    <sys:String x:Key="LOCPlayState_MenuItemRemoveFromPlaytimeSuspendDescription">Entferne Konfiguration, um nur die Spielzeit zu unterbrechen</sys:String>
+    <sys:String x:Key="LOCPlayState_MenuItemAddToProcessesSuspendDescription">Ausgewählte Spiele so konfigurieren, dass sie zum Anhalten von Prozessen gezwungen werden</sys:String>
+    <sys:String x:Key="LOCPlayState_MenuItemRemoveFromProcessesSuspendDescription">Konfiguration entfernen, um das Anhalten von Prozessen zu erzwingen</sys:String>
+    <sys:String x:Key="LOCPlayState_GameMenuItemSuspendGameDescription">Anhalten {0}</sys:String>
+    <sys:String x:Key="LOCPlayState_GameMenuItemResumeGameDescription">Fortsetzen {0}</sys:String>
+    <sys:String x:Key="LOCPlayState_NotificationMessageHotkeyRegisterFailed" xml:space="preserve">Fehler beim Registrieren des konfigurierten Hotkey {0}
+
+Sie können versuchen, eine andere HotKey Kombination zu verwenden, um das Problem möglicherweise zu beheben</sys:String>
+    <sys:String x:Key="LOCPlayState_BlacklistAddedResultsMessage">{0} Spiel(e) auf die PlayState Blacklist gesetzt.</sys:String>
+    <sys:String x:Key="LOCPlayState_BlacklistRemovedResultsMessage">{0} Spiel(e) von der PlayState Blacklist entfernt.</sys:String>
+    <sys:String x:Key="LOCPlayState_PlaytimeSuspendAddedResultsMessage">{0} Spiele(n) wurden so konfiguriert, dass die Spielzeit nur bei Benutzung des konfigurierten Hotkeys unterbrochen wird.</sys:String>
+    <sys:String x:Key="LOCPlayState_PlaytimeSuspendRemovedResultsMessage">Die Konfiguration wurde entfernt, um zu erzwingen, dass die Spielzeit nur unterbrochen wird, wenn der konfigurierte Hotkey von {0} Spiel(en) verwendet wird.</sys:String>
+    <sys:String x:Key="LOCPlayState_ProcessesSuspendAddedResultsMessage">Konfiguriert {0} Spiel(e) so, dass Spielzeit und Prozesse bei Verwendung des konfigurierten Hotkeys angehalten werden.</sys:String>
+    <sys:String x:Key="LOCPlayState_ProcessesSuspendRemovedResultsMessage">Die Konfiguration zum erzwungenen Anhalten von Spielzeit und Prozessen bei Verwendung des konfigurierten Hotkeys von {0} Spiel(en) wurde entfernt.</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusSuspendedMessage">Spiel unterbrochen</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusResumedMessage">Spiel fortgesetzt</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusPlaytimeSuspendedMessage">Spielzeit unterbrochen</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusPlaytimeResumedMessage">Spielzeit fortgesetzt</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusInformationMessage">Informationen:</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusActionMessage">Aktion:</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusPlayStateDataAddedMessage">Das Spiel wurde zu PlayState hinzugefügt!</sys:String>
+    <sys:String x:Key="LOCPlayState_StatusExtensionUsageAvailableMessage">Du kannst das Spiel mit der Erweiterung nutzen</sys:String>
+    <sys:String x:Key="LOCPlayState_ResetLabel">Zurücksetzen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsTabHeaderGeneral">Allgemein</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsTabHeaderGNotificationMessages">Benachrichtigungsmeldungen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsTabHeaderScanExclusions">Scanausschlüsse</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsTabHeaderScanExclusionsDescription">Während des PlayState Scans zur Erkennung von ausführbaren Dateien von Spielen werden alle ausführbaren Dateien, die einen Text aus der folgenden Liste enthalten, ausgeschlossen. Jeder Eintrag sollte durch eine neue Zeile getrennt werden.</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingConfiguredInformationHotkeyTooltip">Zeigt eine Benachrichtigung an, die den aktuellen Pausenstatus und andere Informationen des aktiven Spiels anzeigt</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingChangeHotkeyButtonLabel">Tastenkürzel ändern</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingPressHotkeyPromtButtonLabel">Tastenkombination jetzt drücken</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsNotificationToDisplayLabel">Anzuzeigende Benachrichtigungen:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingShowOnNotificationShowOnNotificationGameAddedLabel">Wenn das Spiel zu PlayState hinzugefügt wird</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingShowOnNotificationOnGameStatusChangeLabel">Bei Spielstatus Änderungen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingNotes" xml:space="preserve">Hinweise:
+
+Die konfigurierten Tastaturkürzel können nicht in anderen Anwendungen verwendet werden.</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsWinNotificationNote" xml:space="preserve">Wenn du den Fokus Assistenten beim Spielen eines Spiels und im Vollbildmodus aktiviert hast, musst du Playnite zur Prioritätsliste hinzufügen, um Windows-Benachrichtigungen zu erhalten und sie so zu konfigurieren, dass sie angezeigt werden.
+
+Diese Funktion wird nur von Windows 10 und Windows 11 unterstützt</sys:String>
+    <sys:String x:Key="LOCPlayState_MessageWinStyleNotificationsFirstSetup" xml:space="preserve">PlayState hat Unterstützung für die Anzeige von Benachrichtigungen als native Windows Benachrichtigungen hinzugefügt. Dies ist standardmäßig aktiviert und kann in den Einstellungen der Erweiterung geändert werden.
+
+Für eine bessere Kompatibilität mit Spielen sind einige Anpassungen an der Windows Konfiguration erforderlich. Ein Link, der die Anweisungen dazu enthält, wird nach dem Schließen dieses Dialogs geöffnet.</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingHelpLabel">Hilfe</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingSubstractSuspendedPlaytimeOnStoppedLabel">Subtrahiere die Zeit die das Spiel von der Spielzeit unterbrochen wurde, wenn es gestoppt wird</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingExcludeShortPlaytimeSessionsLabel">Spielsitzungen ausschließen, die eine Mindestdauer unterschreiten</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingExcludeShortPlaytimeSessionsTooltip">Wenn die Spielzeit oder die Sitzungsdaten unter die konfigurierte Dauer fallen, wird der vorherige Zustand wiederhergestellt und die Spielzeit, die Anzahl der Spiele und das Datum des letzten Spiels wiederhergestellt.</sys:String>
+    <sys:String x:Key="LOCPlayState_MinutesLabel">Minuten</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingSubstractSuspendedPlaytimeOnStoppedTooltip">Hilft dabei, eine genauere Spielzeitangabe in Spielen zu erhalten, indem nur die Zeit, in der das Spiel nicht unterbrochen wurde, zur Spielzeit gezählt wird</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingSubstractOnlyNonLibraryGamesLabel">Nur für Spiele ausführen, die nicht von Bibliothek Plugins verwaltet werden</sys:String>
+    <sys:String x:Key="LOCPlayState_NotificationStyleLabel">Benachrichtigungsstil:</sys:String>
+    <sys:String x:Key="LOCPlayState_NotificationStyleWindowsToast">Windows Popup</sys:String>
+    <sys:String x:Key="LOCPlayState_NotificationStyleSplashWindow">Splash Fenster</sys:String>
+    <sys:String x:Key="LOCPlayState_SessionPlaytimeLabel">Sitzungs Spielzeit:</sys:String>
+    <sys:String x:Key="LOCPlayState_Setting_GlobalSuspendModeLabel">Globaler Unterbrechungsmodus:</sys:String>
+    <sys:String x:Key="LOCPlayState_Setting_SuspendStatusLabel">Status:</sys:String>
+    <sys:String x:Key="LOCPlayState_Setting_SuspendStatusSuspendedLabel">Unterbrochen</sys:String>
+    <sys:String x:Key="LOCPlayState_Setting_SuspendStatusNotSuspendedLabel">Nicht unterbrochen</sys:String>
+    <sys:String x:Key="LOCPlayState_Setting_GlobalSuspendModeTooltp" xml:space="preserve">Gibt an, welcher Unterbrechungsmodus auf Spiele angewendet werden soll.
+
+Dieser Modus kann auch individuell pro Spiel geändert werden, indem die Erweiterungsfunktionen im Erweiterungsmenü verwendet werden.</sys:String>
+    <sys:String x:Key="LOCPlayState_Setting_SuspendModeLabel">Unterbrechungsmodus:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingNotificationShowSessionPlaytime">Zeigt die Spielzeit in der Benachrichtigungsnachricht an</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingNotificationShowTotalPlaytime">Gesamte Spielzeit in der Benachrichtigungsnachricht anzeigen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingUseForegroundAutomaticSuspend">Automatisches Aussetzen von Spielen, wenn sie nicht das aktive Fenster sind</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingUseForegroundAutomaticSuspendNote" xml:space="preserve">Diese Funktion funktioniert je nach Unterbrechungsmodus des laufenden Spiels unterschiedlich.
+
+Spiel unterbrechen: Spiele werden automatisch unterbrochen, wenn sie nicht das aktive Fenster sind, aber sie müssen manuell wieder aufgenommen werden, um wieder ins Spiel zu gelangen.
+
+Spielzeit aussetzen: Die Spiele werden automatisch unterbrochen und wieder aufgenommen, wenn das Spielfenster seinen aktiven Zustand ändert.</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingBringResumedToForeground">Spielfenster in den Vordergrund bringen, wenn sie wiederaufgenommen werden</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingMinimizeGameWindowOnSuspend">Das Spielfenster automatisch minimieren, wenn es unterbrochen wird.</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingMinimizeOnSuspendOnlyIfForeground">Nur minimieren, wenn sich das Spielfenster im Vordergrund befindet.</sys:String>
+    <sys:String x:Key="LOCPlayState_PlayStateManagerViewHeaderLabel">PlayState Manager</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsOtherSectionLabel">Andere</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingShowManagerSidebarItem">PlayState Manager Seitenleiste anzeigen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingShowGameStateSwitchControl">PlayState Schaltfläche zum Wechseln des Spielstatus in Ansichten anzeigen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingShowGameStateSwitchControlTooltip">Ermöglicht das Anhalten und Fortsetzen des aktuell ausgewählten Spiels durch Drücken einer Taste. Erfordert Unterstützung im benutzerdefinierten Thema.</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingFsModeSwitchOnControlConnect">In den Playnite Vollbildmodus wechseln, wenn ein Controller angeschlossen ist</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingDesktopModeSwitchOnControlConnect">Wechseln in den Playnite Desktop Modus, wenn kein Controller angeschlossen ist</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingSwitchModeOnlyIfNoGamesRunning">Wechseln in den Playnite Modus nur, wenn gerade keine Spiele laufen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingSwitchModeIgnoreControllerOnStartupSeconds">Ignoriere den Status des Reglers für die Betriebsartumschaltung für einige Sekunden beim Start:</sys:String>
+    <sys:String x:Key="LOCPlayState_SwitchingToDesktopModeMessage">Wechseln in den Playnite Desktop Modus…</sys:String>
+    <sys:String x:Key="LOCPlayState_SwitchingToFullscreenModeMessage">Wechseln zum Playnite Vollbildmodus…</sys:String>
+    <sys:String x:Key="LOCPlayState_Playtime">Spielzeit:</sys:String>
+    <sys:String x:Key="LOCPlayState_TotalPlaytime">Gesamte Spielzeit:</sys:String>
+    <sys:String x:Key="LOCPlayState_HoursMinutesPlayed">{0} Stunden {1} Minuten</sys:String>
+    <sys:String x:Key="LOCPlayState_HoursMinutePlayed">{0} Stunden {1} Minute</sys:String>
+    <sys:String x:Key="LOCPlayState_HourMinutesPlayed">{0} Stunde {1} Minuten</sys:String>
+    <sys:String x:Key="LOCPlayState_HourMinutePlayed">{0} Stunde {1} Minute</sys:String>
+    <sys:String x:Key="LOCPlayState_SecondsPlayed">{0} Sekunden</sys:String>
+    <sys:String x:Key="LOCPlayState_SecondPlayed">{0} Sekunde</sys:String>
+
+    <sys:String x:Key="LOCPlayStateYesLabel">Ja</sys:String>
+    <sys:String x:Key="LOCPlayStateNoLabel">Nein</sys:String>
+    <sys:String x:Key="LOCPlayState_SuspendModeProcesses">Prozess Modus</sys:String>
+    <sys:String x:Key="LOCPlayState_SuspendModePlaytime">Spielzeit Modus</sys:String>
+    <sys:String x:Key="LOCPlayState_SuspendModeDisabled">Deaktiviert</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerGameLabel">Spiel</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerIsSuspendedLabel">Ist unterbrochen</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerSwitchGameStateLabel">Spiel Status wechseln</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerSetActiveGameLabel">Als aktives Spiel einstellen</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerSuspendModeLabel">Unterbrechungsmodus</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerActiveGameLabel">Aktives Spiel:</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerGridHeaderActionsLabel">Aktionen</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerGameResumeLabel">Spiel fortsetzen</sys:String>
+    <sys:String x:Key="LOCPlayState_ManagerGameSuspendLabel">Spiel unterbrechen</sys:String>
+
+    <sys:String x:Key="LOCPlayState_SettingsHotkeysTabHeaderLabel">Tastenkürzel</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsKeyboardHotkeysLabel">Tastatur Tastenkürzel</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsGamePadHotkeysLabel">Controller Tastaturkürzel</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsEnableControllersHotkeysLabel">Aktiviere Tastenkürzel für Controller</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsEnableAllControllersLabel">Erlaube allen Controllern Tastenkürzel zu aktivieren</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsEnableAllControllersTooltip" xml:space="preserve">Wenn aktiviert, können alle Controller die Tastenkürzel aktivieren.
+
+Wenn deaktiviert, ist nur der erste Controller berechtigt, die Tastenkürzel zu aktivieren</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsSuspendResumeHotkeyLabel">Unterbrechen/Fortsetzen:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsMinimizeMaximizeGameHotkeyLabel">Fenster minimieren/maximieren:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsInformationHotkeyLabel">Information:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsCloseGameHotkeyLabel">Spiel schließen:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsGamePadHotkeyUpdateCountdown">Aktualisiere GamePad Tastenkürzel in {0} Sekunden…</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsGamePadHotkeyButtonsLabel">Tasten: {0}</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsGamePadHotkeyDpadLabel">DPad: {0}</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsGamePadHotkeyTriggersLabel">Auslöser: {0}</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsDuplicateGamepadHotkeyMessage">Ein Controller Tastaturkürzel mit der gleichen Kombination existiert bereits!</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsControllerHotkeyLabel">Controller Tastaturkürzel</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsControllerHotkeyEnterLabel">Controller Tastaturkürzel:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsSuspendSettingsLabel">Einstellungen unterbrechen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsPlaytimeSettingsLabel">Spielzeit Einstellungen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsModeLabel">Modus</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsModeEnterLabel">Modus:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsAddControllerHotkeyLabel">Controller Tastaturkürzel hinzufügen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsRemoveControllerHotkeyLabel">Controller Tastaturkürzel entfernen</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsControllerHotkeyKeyboardInputEnterLabel">Tastatur Eingabe:</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsCtrlHotkeyKeyboardInputLabel">Tastatur Eingabe</sys:String>
+    <sys:String x:Key="LOCPlayState_SettingsSetKeyboardInputLabel">Tastatureingabe festlegen</sys:String>
+    <sys:String x:Key="LOCPlayState_NoneLabel">Nichts</sys:String>
+    <sys:String x:Key="LOCPlayState_ControllerHotkeyModeDisabledLabel">Deaktiviert</sys:String>
+    <sys:String x:Key="LOCPlayState_ControllerHotkeyModeGameRunningLabel">Spiel läuft</sys:String>
+    <sys:String x:Key="LOCPlayState_ControllerHotkeyModeGameNotRunningLabel">Spiel läuft nicht</sys:String>
+    <sys:String x:Key="LOCPlayState_ControllerHotkeyModeAlwaysLabel">Immer</sys:String>
+</ResourceDictionary>

@@ -1,0 +1,14 @@
+﻿Id: PlayState
+Name: PlayState Reforged
+Author: gOOvER (orig. darklinkpower)
+Version: 2.81.0
+Module: PlayState.dll
+Type: GenericPlugin
+Icon: icon.png
+Links:
+    - Name: GitHub
+      Url: https://github.com/NiteForge/PlayState
+    - Name: Issues
+      Url: https://github.com/NiteForge/PlayState/issues
+    - Name: Support
+      Url: https://donate.goover.dev

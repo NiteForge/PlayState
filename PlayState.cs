@@ -32,6 +32,8 @@ namespace PlayState
         private readonly Dictionary<Guid, Game> _gameCloneDictionary = new Dictionary<Guid, Game>();
 
         private IntPtr mainWindowHandle;
+        private HwndSource _hwndSource;
+        private Timer _switchModeControllerTimer;
         private bool globalHotkeyRegistered = false;
         private bool _isAnyGameRunning = false;
         private bool switchPlayniteModeStarted = false;
@@ -95,11 +97,13 @@ namespace PlayState
         {
             Task.Run(() =>
             {
+                _switchModeControllerTimer?.Dispose();
                 var switchModeControllerTimer = new Timer(2000)
                 {
                     AutoReset = true,
                     Enabled = true
                 };
+                _switchModeControllerTimer = switchModeControllerTimer;
 
                 Task.Delay(TimeSpan.FromSeconds(Settings.Settings.SwitchModeIgnoreCtrlStateOnStartupSeconds))
                     .GetAwaiter().GetResult();
@@ -185,7 +189,7 @@ namespace PlayState
                 // A notification is shown so Playnite is added to the list
                 // to add Playnite to the priority list
                 _messagesHandler.ShowGenericNotification("PlayState");
-                ProcessStarter.StartUrl(@"https://github.com/darklinkpower/PlayniteExtensionsCollection/wiki/PlayState#window-notification-style-configuration");
+                ProcessStarter.StartUrl(@"https://github.com/NiteForge/PlayState");
             }
 
             var mainWindow = Application.Current.MainWindow;
@@ -197,11 +201,32 @@ namespace PlayState
 
             var windowInterop = new WindowInteropHelper(mainWindow);
             mainWindowHandle = windowInterop.Handle;
-            var hwndSource = HwndSource.FromHwnd(mainWindowHandle);
-            hwndSource.AddHook(HwndHook);
+            _hwndSource = HwndSource.FromHwnd(mainWindowHandle);
+            if (_hwndSource != null)
+            {
+                _hwndSource.AddHook(HwndHook);
+            }
             RegisterHotkey();
             Settings.Settings.PropertyChanged += Settings_PropertyChanged;
             SetSwitchModesOnControlCheck();
+        }
+
+        public override void Dispose()
+        {
+            try
+            {
+                Settings.Settings.PropertyChanged -= Settings_PropertyChanged;
+                if (_hwndSource != null)
+                {
+                    _hwndSource.RemoveHook(HwndHook);
+                    _hwndSource = null;
+                }
+                _switchModeControllerTimer?.Stop();
+                _switchModeControllerTimer?.Dispose();
+                _switchModeControllerTimer = null;
+            }
+            catch { }
+            base.Dispose();
         }
 
         public override void OnGameStarting(OnGameStartingEventArgs args)
